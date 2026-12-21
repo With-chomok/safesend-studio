@@ -2,7 +2,7 @@
 
 Check your message for words that commonly trigger Fiverr warnings **before** you send it, and rewrite them into safe, professional, on-platform wording in one click.
 
-**Live site:** https://with-chomok.github.io/safesend-studio/
+**Live site:** https://safesend-studio.vercel.app/
 
 ## Features
 
@@ -19,7 +19,7 @@ Check your message for words that commonly trigger Fiverr warnings **before** yo
 - Next.js 15 (App Router, static export)
 - TypeScript
 - Pure CSS design system (no UI library)
-- GitHub Actions → GitHub Pages deployment
+- Vercel deployment (auto-deploy on every push to `main`)
 
 ## Run locally
 
