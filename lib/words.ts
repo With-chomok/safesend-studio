@@ -184,6 +184,11 @@ export const FLAGGED_TERMS: FlaggedTerm[] = [
     ["different platform", "Fiverr"],
   ]),
   ...group("Reviews & ratings", "high", [
+    ["leave a five star review", "share your kind words"],
+    ["leave a 5 star review", "share your kind words"],
+    ["leave a five-star review", "share your kind words"],
+    ["a five star review", "your kind words"],
+    ["a 5 star review", "your kind words"],
     ["five star review", "kind words"],
     ["5 star review", "kind words"],
     ["five-star review", "kind words"],
