@@ -6,7 +6,7 @@ Check your message for words that commonly trigger Fiverr warnings **before** yo
 
 ## Features
 
-- **217 flagged terms** across contact details, messaging apps, social profiles, outside payment, other marketplaces, review requests and off-platform phrases — each with a safe replacement
+- **224 flagged terms** across contact details, messaging apps, social profiles, outside payment, other marketplaces, review requests and off-platform phrases — each with a safe replacement
 - **Pattern detection** for email addresses, external links, phone-like numbers and @handles
 - **Live scanning** with highlighted preview, risk score ring and per-category safety report
 - **Fix one or fix all**, with undo, copy-to-clipboard and character-limit tracking
